@@ -1,0 +1,98 @@
+body {
+    background-color: #ffa8c5;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    padding: 50px;
+    margin: 0;
+}
+
+/* Cabeçalho */
+h1 {
+    color: #e91e63;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    color: #333;
+}
+
+/* Container das imagens */
+.imagem {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* Estilo das imagens */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    object-fit: cover; /* Garante que a imagem se ajuste sem distorção */
+}
+
+/* Definir tamanhos para as imagens */
+.imagem img {
+    width: 280px; /* Tamanho fixo para as imagens */
+    height: 200px; /* Altura fixada para evitar esticamento vertical */
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Efeito de hover nas imagens */
+.imagem img:hover {
+    transform: scale(1.05); /* Efeito de zoom suave */
+}
+
+/* Link de volta */
+.back-link {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #e91e63;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+}
+
+/* Efeito de hover no link */
+.back-link:hover {
+    background-color: #d81b60;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 50px;
+    font-size: 1.2em;
+    color: #444;
+}
+
+.mensagem {
+    
+    border-radius: 10px;
+    
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.2em;
+    color: #444;
+    line-height: 1.8;  /* Espaçamento entre as linhas dentro dos parágrafos */
+    text-align: left;
+}
+
+.mensagem h2 {
+    color: #e91e63;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+/* Espaço entre os parágrafos */
+.mensagem p {
+    margin-bottom: 20px;  /* Espaço entre cada parágrafo */
+}
